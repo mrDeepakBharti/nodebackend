@@ -11,6 +11,6 @@ app.get('/deepak',(req, res) => {
     res.send('Hello Deepak this side');
 });
 
-app.listen(process.env.port, () => {
+app.listen(port, () => {
   console.log(`Server running at http://localhost:${port}`);
 });
